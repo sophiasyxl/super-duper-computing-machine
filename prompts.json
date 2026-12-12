@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "category": "Creative",
+    "prompt": "Write a scene where a character finds an old letter that changes everything they believed about their family."
+  },
+  {
+    "id": 2,
+    "category": "Creative",
+    "prompt": "Describe a city that only exists between midnight and 3 a.m. What happens there, and who visits it?"
+  },
+  {
+    "id": 3,
+    "category": "Creative",
+    "prompt": "A character wakes up with the ability to hear one secret thought from every person they meet. Write the first hour of their day."
+  },
+  {
+    "id": 4,
+    "category": "Creative",
+    "prompt": "Write a short story that begins with the sentence: 'The last library on Earth closed its doors on a Tuesday.'"
+  },
+  {
+    "id": 5,
+    "category": "Creative",
+    "prompt": "Two strangers share an umbrella during a sudden storm. By the time the rain stops, one of them has changed their life plan. Tell that story."
+  },
+  {
+    "id": 6,
+    "category": "Creative",
+    "prompt": "Invent a new emotion that doesn't have a name in any language. Describe the moment a character feels it for the first time."
+  },
+  {
+    "id": 7,
+    "category": "Creative",
+    "prompt": "A character receives a package addressed to them containing only a single key and a note that says 'You'll know when.' Write what happens next."
+  },
+  {
+    "id": 8,
+    "category": "Creative",
+    "prompt": "Write from the perspective of a book that has been left unread on a shelf for twenty years. What does it notice?"
+  },
+  {
+    "id": 9,
+    "category": "Creative",
+    "prompt": "A character can only tell the truth for 24 hours. Describe the most important conversation they have during that day."
+  },
+  {
+    "id": 10,
+    "category": "Creative",
+    "prompt": "Create a short myth about how a common everyday object (a mirror, a pair of shoes, a window) first came into the world."
+  },
+  {
+    "id": 11,
+    "category": "Analytical",
+    "prompt": "Argue for or against the idea that social media has made teenagers better or worse writers. Use at least one concrete example."
+  },
+  {
+    "id": 12,
+    "category": "Analytical",
+    "prompt": "Is it more important for a high school student to read classic literature or contemporary books? Defend your position."
+  },
+  {
+    "id": 13,
+    "category": "Analytical",
+    "prompt": "Some people say failure is the best teacher. Others say success builds confidence. Which do you think is more valuable for growth, and why?"
+  },
+  {
+    "id": 14,
+    "category": "Analytical",
+    "prompt": "Should schools replace traditional grades with detailed written feedback? Explain the benefits and drawbacks of each system."
+  },
+  {
+    "id": 15,
+    "category": "Analytical",
+    "prompt": "In what ways can storytelling be a more powerful tool for persuasion than statistics alone? Give examples."
+  },
+  {
+    "id": 16,
+    "category": "Analytical",
+    "prompt": "Do you think artificial intelligence will eventually replace human writers, or will it become a collaborative tool? Support your view."
+  },
+  {
+    "id": 17,
+    "category": "Analytical",
+    "prompt": "What is the difference between being 'busy' and being 'productive'? How does this distinction show up in student life?"
+  },
+  {
+    "id": 18,
+    "category": "Analytical",
+    "prompt": "Should creative writing be a required subject in high school the same way math or science is? Why or why not?"
+  },
+  {
+    "id": 19,
+    "category": "Analytical",
+    "prompt": "Examine the idea that 'comparison is the thief of joy.' When, if ever, can comparison be useful?"
+  },
+  {
+    "id": 20,
+    "category": "Analytical",
+    "prompt": "Is it better to have a wide range of shallow interests or a few deep ones? Argue your position with personal or observed examples."
+  },
+  {
+    "id": 21,
+    "category": "Literature-based",
+    "prompt": "Take a minor character from a book you've read and rewrite a key scene from their point of view."
+  },
+  {
+    "id": 22,
+    "category": "Literature-based",
+    "prompt": "Choose a famous opening line from a novel and write an entirely different story that begins with the same sentence."
+  },
+  {
+    "id": 23,
+    "category": "Literature-based",
+    "prompt": "If you could ask any fictional character one question, who would it be and what would you ask? Write their possible answer."
+  },
+  {
+    "id": 24,
+    "category": "Literature-based",
+    "prompt": "Rewrite a well-known fairy tale as if it took place in a modern high school."
+  },
+  {
+    "id": 25,
+    "category": "Literature-based",
+    "prompt": "Pick a book that disappointed you. Write a short alternative ending that would have satisfied you more."
+  },
+  {
+    "id": 26,
+    "category": "Literature-based",
+    "prompt": "Imagine two characters from completely different books meet in a coffee shop. Write their conversation."
+  },
+  {
+    "id": 27,
+    "category": "Literature-based",
+    "prompt": "Describe a setting from a book you love as if you were writing a travel brochure for it."
+  },
+  {
+    "id": 28,
+    "category": "Literature-based",
+    "prompt": "Write a letter from one fictional character to another, explaining a choice they made in their story."
+  },
+  {
+    "id": 29,
+    "category": "Literature-based",
+    "prompt": "Choose a theme that appears in multiple books you've read (loneliness, ambition, identity, etc.). Compare how two different authors handle it."
+  },
+  {
+    "id": 30,
+    "category": "Literature-based",
+    "prompt": "If a book you love were adapted into a limited series, what would the first episode need to accomplish? Outline it."
+  }
+]
